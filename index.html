@@ -1,95 +1,230 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Aswin Kumar | Portfolio</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #0f0f0f;
-      color: #e0e0e0;
-    }
-    header {
-      text-align: center;
-      padding: 40px 20px;
-    }
-    h1 { margin: 0; }
-    a { color: #4fc3f7; text-decoration: none; }
-    section {
-      max-width: 900px;
-      margin: auto;
-      padding: 20px;
-    }
-    .card {
-      background: #1a1a1a;
-      padding: 20px;
-      margin-bottom: 20px;
-      border-radius: 10px;
-    }
-    .links a {
-      margin-right: 10px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aswin Kumar P - Portfolio</title>
+<style>
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #181a1b;
+    color: #d8d4cf;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #1e2022;
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: 1px solid #333;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+h1 {
+    color: #e8e6e3;
+    margin: 0 0 10px 0;
+    font-size: 2.5rem;
+}
+
+h2 {
+    color: #e8e6e3;
+    border-bottom: 2px solid #333;
+    padding-bottom: 10px;
+    margin-top: 40px;
+}
+
+h3 {
+    color: #e8e6e3;
+    margin-bottom: 5px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+a {
+    color: #66b2ff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.contact-info {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+    font-size: 0.95rem;
+}
+
+.badge {
+    background-color: #2a2d2f;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: #1e2022;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #333;
+}
+
+.project-links {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+ul {
+    padding-left: 20px;
+    margin-top: 10px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+    border-top: 1px solid #333;
+    font-size: 0.9rem;
+    color: #a09f9d;
+}
+</style>
 </head>
 <body>
 
 <header>
-  <h1>Aswin Kumar P</h1>
-  <p>Data Science Student | Developer</p>
-  <p>
-    <a href="https://github.com/anaconda2401">GitHub</a> |
-    <a href="#">LinkedIn</a>
-  </p>
+    <h1>Aswin Kumar P</h1>
+    <p>Software Developer | Data Science & Backend Systems</p>
+    <div class="contact-info">
+        <span class="badge">Vellore</span>
+        <span class="badge">7806867849</span>
+        <a href="mailto:aswinkumarpalani2006@gmail.com" class="badge">aswinkumarpalani2006@gmail.com</a>
+        <a href="https://github.com/anaconda2401" target="_blank" class="badge">GitHub</a>
+        <a href="#" target="_blank" class="badge">LinkedIn</a>
+    </div>
 </header>
 
-<section>
-  <h2>About</h2>
-  <p>
-    I am a Data Science student with experience in machine learning, backend systems, and security-focused applications. I enjoy building real-world projects that combine practical engineering with modern technologies.
-  </p>
-</section>
+<div class="container">
+    <section>
+        <h2>About Me</h2>
+        <p>I am an Integrated M.Tech Data Science student at VIT, Vellore with a strong interest in building practical, real-world software systems. My work focuses on combining machine learning, backend development, and security to create scalable and efficient applications.</p>
+        <p>I have hands-on experience in developing full-stack applications, designing secure authentication systems, and building intelligent models using modern NLP techniques. I enjoy working in Linux-based environments, exploring system-level concepts, and solving problems that require both analytical thinking and engineering skills.</p>
+        <p>My goal is to contribute to impactful projects where I can apply my knowledge in data science, backend systems, and software engineering while continuously learning and improving.</p>
+    </section>
 
-<section>
-  <h2>Projects</h2>
+    <section>
+        <h2>Education</h2>
+        <div class="card">
+            <h3>Integrated M.Tech in Data Science</h3>
+            <p><strong>VIT, Vellore</strong> — Expected Graduation: 2028</p>
+            <p><strong>Relevant Coursework:</strong> Data Structures, Database Management Systems, Operating Systems</p>
+        </div>
+    </section>
 
-  <div class="card">
-    <h3>Fake News Detection System</h3>
-    <p>Hybrid ML + Deep Learning system using XGBoost and DistilBERT with real-time inference.</p>
-    <div class="links">
-      <a href="https://github.com/anaconda2401/fake-news-detection">GitHub</a>
-    </div>
-  </div>
+    <section>
+        <h2>Core Strengths & Technical Skills</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Programming</h3>
+                <p>JavaScript, Python, Java, C, Bash</p>
+            </div>
+            <div class="card">
+                <h3>Machine Learning & NLP</h3>
+                <p>TF-IDF, XGBoost, DistilBERT</p>
+            </div>
+            <div class="card">
+                <h3>Backend & Web</h3>
+                <p>FastAPI, Node.js, REST APIs, HTML, CSS</p>
+            </div>
+            <div class="card">
+                <h3>Databases</h3>
+                <p>PostgreSQL, MongoDB</p>
+            </div>
+            <div class="card">
+                <h3>Security Systems</h3>
+                <p>JWT, HMAC, Authentication Flows</p>
+            </div>
+            <div class="card">
+                <h3>Tools, Systems & DevOps</h3>
+                <p>Git, Docker, Linux, MQTT, Unity</p>
+            </div>
+        </div>
+    </section>
 
-  <div class="card">
-    <h3>AuthVault</h3>
-    <p>Serverless SSO authentication system using Netlify Functions, Supabase, and JWT.</p>
-    <div class="links">
-      <a href="https://github.com/anaconda2401/authvault">GitHub</a>
-    </div>
-  </div>
+    <section>
+        <h2>Projects</h2>
+        
+        <div class="card" style="margin-bottom: 20px;">
+            <h3>Fake News Detection System (TruthLens)</h3>
+            <p><em>2025</em></p>
+            <ul>
+                <li>Developed a full-stack fake news detection system combining TF-IDF, Logistic Regression, and XGBoost with a DistilBERT transformer model for improved classification accuracy (~90%+ expected).</li>
+                <li>Built a FastAPI backend for real-time inference and integrated it with a Node.js (Express) frontend for interactive predictions.</li>
+                <li>Implemented text preprocessing pipelines to remove noise and prevent dataset leakage, improving model reliability.</li>
+                <li>Designed a dual-model prediction system with confidence scoring and evaluated performance using F1-score, ROC-AUC, precision, and recall.</li>
+                <li><strong>Technologies:</strong> Python, FastAPI, Node.js, DistilBERT, XGBoost</li>
+            </ul>
+            <div class="project-links">
+                <a href="https://github.com/anaconda2401/fake-news-detection" target="_blank">View Source on GitHub</a>
+            </div>
+        </div>
 
-  <div class="card">
-    <h3>CommandMesh</h3>
-    <p>Secure remote command network using MQTT, PWA, and HMAC-based authentication.</p>
-    <div class="links">
-      <a href="https://github.com/anaconda2401/CommandMesh">GitHub</a>
-      <a href="https://anaconda2401.github.io/CommandMesh/">Live Demo</a>
-    </div>
-  </div>
+        <div class="card" style="margin-bottom: 20px;">
+            <h3>AuthVault – Serverless SSO Authentication System</h3>
+            <p><em>2025</em></p>
+            <ul>
+                <li>Engineered a centralized Single Sign-On (SSO) system using Netlify Functions and Supabase for seamless authentication across multiple applications.</li>
+                <li>Implemented RS256 JWT-based authentication with asymmetric key signing and a JWKS endpoint for secure token verification.</li>
+                <li>Designed a dynamic origin whitelist system using Supabase to prevent unauthorized redirect attacks.</li>
+                <li>Built secure session handling using HttpOnly, Secure cookies and deployed a fully serverless architecture.</li>
+                <li><strong>Technologies:</strong> JavaScript, Netlify Functions, Supabase, JWT, Authentication</li>
+            </ul>
+            <div class="project-links">
+                <a href="https://github.com/anaconda2401/authvault" target="_blank">View Source on GitHub</a>
+            </div>
+        </div>
 
-</section>
+        <div class="card">
+            <h3>CommandMesh – Secure Remote Command Network</h3>
+            <p><em>2025 – Present</em></p>
+            <ul>
+                <li>Built a cross-platform remote command system enabling control of PC and Android devices via a Progressive Web App (PWA).</li>
+                <li>Implemented real-time communication using MQTT (HiveMQ cloud) over TLS encryption, eliminating the need for port forwarding.</li>
+                <li>Designed a secure command execution system using HMAC-SHA256 signatures and timestamp validation to prevent replay attacks.</li>
+                <li>Developed modular Python nodes for desktop and Android (Termux) with dynamic device discovery and automation support.</li>
+                <li><strong>Technologies:</strong> Python, MQTT, PWA, JavaScript, Security</li>
+            </ul>
+            <div class="project-links">
+                <a href="https://github.com/anaconda2401/CommandMesh" target="_blank">View Source on GitHub</a> | 
+                <a href="https://anaconda2401.github.io/CommandMesh/" target="_blank">Live Demo</a>
+            </div>
+        </div>
+    </section>
+</div>
 
-<section>
-  <h2>Skills</h2>
-  <p>
-    Python, JavaScript, FastAPI, Node.js, Machine Learning, NLP, Docker, Linux, PostgreSQL, MongoDB, MQTT, Security Systems
-  </p>
-</section>
-
-<footer style="text-align:center; padding:20px;">
-  <p>© 2026 Aswin Kumar</p>
+<footer>
+    <p>&copy; 2026 Aswin Kumar P.</p>
 </footer>
 
 </body>
