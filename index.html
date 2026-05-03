@@ -3,129 +3,175 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Aswin Kumar P - Portfolio</title>
+<title>Aswin Kumar P | Portfolio</title>
 <style>
+:root {
+    --bg-base: #121212;
+    --bg-surface: #1e1e1e;
+    --bg-surface-hover: #242424;
+    --text-primary: #ededed;
+    --text-secondary: #a1a1aa;
+    --border-color: #3f3f46;
+    --accent-color: #60a5fa;
+
+    --text-sm: 0.875rem;
+    --text-base: 1rem;
+    --text-lg: 1.125rem;
+    --text-xl: 1.5rem;
+    --text-2xl: 2.25rem;
+
+    --space-xs: 0.5rem;
+    --space-sm: 1rem;
+    --space-md: 1.5rem;
+    --space-lg: 2rem;
+    --space-xl: 4rem;
+
+    --radius-sm: 4px;
+    --radius-md: 8px;
+
+    --transition-standard: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
 body {
     font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    background-color: #181a1b;
-    color: #d8d4cf;
+    background-color: var(--bg-base);
+    color: var(--text-secondary);
     margin: 0;
     padding: 0;
     line-height: 1.6;
+    font-size: var(--text-base);
 }
 
-header {
-    background-color: #1e2022;
-    padding: 60px 20px;
-    text-align: center;
-    border-bottom: 1px solid #333;
+h1, h2, h3 {
+    color: var(--text-primary);
+    margin: 0 0 var(--space-xs) 0;
+    font-weight: 600;
+    line-height: 1.2;
 }
 
-.container {
-    max-width: 900px;
-    margin: 0 auto;
-    padding: 40px 20px;
-}
+h1 { font-size: var(--text-2xl); }
+h2 { font-size: var(--text-xl); margin-top: var(--space-xl); margin-bottom: var(--space-lg); border-bottom: 1px solid var(--border-color); padding-bottom: var(--space-xs); }
+h3 { font-size: var(--text-lg); }
 
-h1 {
-    color: #e8e6e3;
-    margin: 0 0 10px 0;
-    font-size: 2.5rem;
-}
-
-h2 {
-    color: #e8e6e3;
-    border-bottom: 2px solid #333;
-    padding-bottom: 10px;
-    margin-top: 40px;
-}
-
-h3 {
-    color: #e8e6e3;
-    margin-bottom: 5px;
-}
-
-p {
-    margin-bottom: 15px;
-}
+p { margin: 0 0 var(--space-sm) 0; }
 
 a {
-    color: #66b2ff;
+    color: var(--accent-color);
     text-decoration: none;
+    transition: color var(--transition-standard);
 }
 
 a:hover {
+    color: #93c5fd;
     text-decoration: underline;
+}
+
+ul {
+    padding-left: var(--space-md);
+    margin: var(--space-xs) 0 var(--space-md) 0;
+}
+
+li {
+    margin-bottom: var(--space-xs);
+}
+
+header {
+    background-color: var(--bg-surface);
+    padding: var(--space-xl) var(--space-md);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 var(--space-md);
 }
 
 .contact-info {
     display: flex;
-    justify-content: center;
     flex-wrap: wrap;
-    gap: 15px;
-    margin-top: 20px;
-    font-size: 0.95rem;
+    gap: var(--space-sm);
+    margin-top: var(--space-md);
+    font-size: var(--text-sm);
 }
 
 .badge {
-    background-color: #2a2d2f;
-    padding: 5px 10px;
-    border-radius: 4px;
-    font-size: 0.9rem;
+    background-color: var(--bg-base);
+    border: 1px solid var(--border-color);
+    padding: var(--space-xs) var(--space-sm);
+    border-radius: var(--radius-sm);
+    color: var(--text-primary);
+}
+
+a.badge {
+    color: var(--accent-color);
+    border-color: var(--border-color);
+}
+
+a.badge:hover {
+    background-color: var(--bg-surface-hover);
+    text-decoration: none;
 }
 
 .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: var(--space-md);
 }
 
 .card {
-    background-color: #1e2022;
-    padding: 25px;
-    border-radius: 8px;
-    border: 1px solid #333;
+    background-color: var(--bg-surface);
+    padding: var(--space-lg);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-color);
+    transition: transform var(--transition-standard), background-color var(--transition-standard);
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    background-color: var(--bg-surface-hover);
+}
+
+.card-subtitle {
+    font-size: var(--text-sm);
+    color: var(--text-secondary);
+    margin-bottom: var(--space-sm);
+    display: block;
 }
 
 .project-links {
-    margin-top: 15px;
-    font-weight: bold;
-}
-
-ul {
-    padding-left: 20px;
-    margin-top: 10px;
-}
-
-li {
-    margin-bottom: 8px;
+    margin-top: var(--space-md);
+    font-size: var(--text-sm);
+    display: flex;
+    gap: var(--space-sm);
 }
 
 footer {
+    padding: var(--space-xl) var(--space-md);
     text-align: center;
-    padding: 30px;
-    margin-top: 40px;
-    border-top: 1px solid #333;
-    font-size: 0.9rem;
-    color: #a09f9d;
+    font-size: var(--text-sm);
+    border-top: 1px solid var(--border-color);
+    margin-top: var(--space-xl);
 }
 </style>
 </head>
 <body>
 
 <header>
-    <h1>Aswin Kumar P</h1>
-    <p>Software Developer | Data Science & Backend Systems</p>
-    <div class="contact-info">
-        <span class="badge">Vellore</span>
-        <span class="badge">7806867849</span>
-        <a href="mailto:aswinkumarpalani2006@gmail.com" class="badge">aswinkumarpalani2006@gmail.com</a>
-        <a href="https://github.com/anaconda2401" target="_blank" class="badge">GitHub</a>
-        <a href="#" target="_blank" class="badge">LinkedIn</a>
+    <div class="container">
+        <h1>Aswin Kumar P</h1>
+        <p>Software Developer | Data Science & Backend Systems</p>
+        <div class="contact-info">
+            <span class="badge">Vellore</span>
+            <span class="badge">7806867849</span>
+            <a href="mailto:aswinkumarpalani2006@gmail.com" class="badge">aswinkumarpalani2006@gmail.com</a>
+            <a href="https://github.com/anaconda2401" target="_blank" class="badge">GitHub</a>
+            <a href="https://anaconda2401.github.io/" target="_blank" class="badge">Portfolio Site</a>
+        </div>
     </div>
 </header>
 
-<div class="container">
+<main class="container">
     <section>
         <h2>About Me</h2>
         <p>I am an Integrated M.Tech Data Science student at VIT, Vellore with a strong interest in building practical, real-world software systems. My work focuses on combining machine learning, backend development, and security to create scalable and efficient applications.</p>
@@ -137,13 +183,13 @@ footer {
         <h2>Education</h2>
         <div class="card">
             <h3>Integrated M.Tech in Data Science</h3>
-            <p><strong>VIT, Vellore</strong> — Expected Graduation: 2028</p>
+            <span class="card-subtitle">VIT, Vellore | Expected Graduation: 2028</span>
             <p><strong>Relevant Coursework:</strong> Data Structures, Database Management Systems, Operating Systems</p>
         </div>
     </section>
 
     <section>
-        <h2>Core Strengths & Technical Skills</h2>
+        <h2>Core Strengths</h2>
         <div class="grid">
             <div class="card">
                 <h3>Programming</h3>
@@ -154,20 +200,20 @@ footer {
                 <p>TF-IDF, XGBoost, DistilBERT</p>
             </div>
             <div class="card">
-                <h3>Backend & Web</h3>
-                <p>FastAPI, Node.js, REST APIs, HTML, CSS</p>
-            </div>
-            <div class="card">
-                <h3>Databases</h3>
-                <p>PostgreSQL, MongoDB</p>
+                <h3>Backend Development</h3>
+                <p>FastAPI, Node.js, REST APIs</p>
             </div>
             <div class="card">
                 <h3>Security Systems</h3>
                 <p>JWT, HMAC, Authentication Flows</p>
             </div>
             <div class="card">
-                <h3>Tools, Systems & DevOps</h3>
-                <p>Git, Docker, Linux, MQTT, Unity</p>
+                <h3>System Design & Networking</h3>
+                <p>MQTT, Distributed Communication</p>
+            </div>
+            <div class="card">
+                <h3>Tools & Infrastructure</h3>
+                <p>Git, Docker, Linux, PostgreSQL, MongoDB</p>
             </div>
         </div>
     </section>
@@ -175,9 +221,9 @@ footer {
     <section>
         <h2>Projects</h2>
         
-        <div class="card" style="margin-bottom: 20px;">
+        <div class="card" style="margin-bottom: var(--space-md);">
             <h3>Fake News Detection System (TruthLens)</h3>
-            <p><em>2025</em></p>
+            <span class="card-subtitle">2025</span>
             <ul>
                 <li>Developed a full-stack fake news detection system combining TF-IDF, Logistic Regression, and XGBoost with a DistilBERT transformer model for improved classification accuracy (~90%+ expected).</li>
                 <li>Built a FastAPI backend for real-time inference and integrated it with a Node.js (Express) frontend for interactive predictions.</li>
@@ -186,13 +232,13 @@ footer {
                 <li><strong>Technologies:</strong> Python, FastAPI, Node.js, DistilBERT, XGBoost</li>
             </ul>
             <div class="project-links">
-                <a href="https://github.com/anaconda2401/fake-news-detection" target="_blank">View Source on GitHub</a>
+                <a href="https://github.com/anaconda2401/fake-news-detection" target="_blank">View Source</a>
             </div>
         </div>
 
-        <div class="card" style="margin-bottom: 20px;">
-            <h3>AuthVault – Serverless SSO Authentication System</h3>
-            <p><em>2025</em></p>
+        <div class="card" style="margin-bottom: var(--space-md);">
+            <h3>AuthVault: Serverless SSO Authentication System</h3>
+            <span class="card-subtitle">2025</span>
             <ul>
                 <li>Engineered a centralized Single Sign-On (SSO) system using Netlify Functions and Supabase for seamless authentication across multiple applications.</li>
                 <li>Implemented RS256 JWT-based authentication with asymmetric key signing and a JWKS endpoint for secure token verification.</li>
@@ -201,13 +247,13 @@ footer {
                 <li><strong>Technologies:</strong> JavaScript, Netlify Functions, Supabase, JWT, Authentication</li>
             </ul>
             <div class="project-links">
-                <a href="https://github.com/anaconda2401/authvault" target="_blank">View Source on GitHub</a>
+                <a href="https://github.com/anaconda2401/authvault" target="_blank">View Source</a>
             </div>
         </div>
 
         <div class="card">
-            <h3>CommandMesh – Secure Remote Command Network</h3>
-            <p><em>2025 – Present</em></p>
+            <h3>CommandMesh: Secure Remote Command Network</h3>
+            <span class="card-subtitle">2025 | Present</span>
             <ul>
                 <li>Built a cross-platform remote command system enabling control of PC and Android devices via a Progressive Web App (PWA).</li>
                 <li>Implemented real-time communication using MQTT (HiveMQ cloud) over TLS encryption, eliminating the need for port forwarding.</li>
@@ -216,15 +262,17 @@ footer {
                 <li><strong>Technologies:</strong> Python, MQTT, PWA, JavaScript, Security</li>
             </ul>
             <div class="project-links">
-                <a href="https://github.com/anaconda2401/CommandMesh" target="_blank">View Source on GitHub</a> | 
+                <a href="https://github.com/anaconda2401/CommandMesh" target="_blank">View Source</a>
                 <a href="https://anaconda2401.github.io/CommandMesh/" target="_blank">Live Demo</a>
             </div>
         </div>
     </section>
-</div>
+</main>
 
 <footer>
-    <p>&copy; 2026 Aswin Kumar P.</p>
+    <div class="container">
+        <p>&copy; 2026 Aswin Kumar P</p>
+    </div>
 </footer>
 
 </body>
